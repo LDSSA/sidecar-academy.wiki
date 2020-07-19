@@ -1,7 +1,7 @@
 The Unofficial Sidecar Academy is a self-paced, community-powered course following all the materials used by the Starters Academy.
 
 This will be its first edition, so be very welcome!
-It consists of approximately 30 Learning Units, 6 Hackathons and 1 capstone project.
+It consists of approximately 30 Learning Units
 There's a Prep-Course, with 3 Unites which you probably have done.
 Although it's not mandatory, we *highly* recommend you do it. 
 
@@ -34,28 +34,3 @@ BLUs are longer LUs that are used during the specializations. They consist of:
 An exercise notebook, which contains graded challenges for the students to solve, and some optional extra exercises. Each specialization has 3 BLUs and it takes about 10 hours to go through the contents and solve the exercises.
 Hackathons
 Hackathons are longer and less structured exercises, always done in teams, in which the students must complete a relatively advanced project. Hackathons require the students to make use of the skills they learned in the Learning Units, but also to excel at teamwork and communication. 
-
-Hackathons consist of:
-
-A set of instructions
-A submissions platform for students to submit their answers
-A presentations stage, where each team must present their methodology
-A leaderboard for students to know where they stand in the rankings
-There are 6 hackathons in total.
-
-Specializations
-Specializations are sets of Learning Units and Hackathons, focusing on specific themes.
-
-The first specialization consists of:
-
-3 SLUs that are covered during the admissions process (see here)
-16 SLUs that are covered during the Bootcamp
-Hackathon #1 about Binary Classification
-The remaining 5 specializations consist of:
-
-3 BLUs
-A hackathon
-In order to participate in a hackathon, the student must have completed all the LUs for that specialization, with a minimum score of 80%.
-
-Capstone
-The Capstone is the final project, where students will put everything they've learned together. The Capstone must be completed individually.
