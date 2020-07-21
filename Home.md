@@ -14,7 +14,7 @@ There's a Prep-Course, with 3 Units which you probably have done, although it's 
 
 This edition is also the first to be held remotely, following the guidelines recommended by the Portuguese government and the world health organization.
 
-It should not be mistaken for the Lisbon Data Science Academy, which is the organization responsible for running the course or the Unofficial Sidecar Academy
+It should not be mistaken for the Lisbon Data Science Academy, which is the organization responsible for running the course or the Unofficial Sidecar Academy.
 
 # **Structure**
 The Unofficial Sidecar Academy lasts approximately 30 weeks of part-time work over the course of 8 months. Everything is done remotely via GitHub, Slack, and the material's self-grading system. You do not need to quit your primary responsibility to take part in this course.
