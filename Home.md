@@ -2,11 +2,11 @@ The Unofficial Sidecar Academy is a self-paced, community-powered course followi
 
 # **The Calendar at the moments stands as follows**
 
-Official launch date: 22nd of July;
-Last day to apply: 29th of July;
-Announcing the chosen ones: 31st of July;
-The course begins: 4th August;
-The First 9 weeks should be dedicated to the Prep-course, again.
+- Official launch date: 22nd of July
+- Last day to apply: 29th of July
+- Announcing the chosen ones: 31st of July
+- The course begins: 4th August
+- The First 9 weeks should be dedicated to the Prep-course, again.
 
 This will be its first edition, so be very welcome!
 It consists of approximately 30 Learning Units.
