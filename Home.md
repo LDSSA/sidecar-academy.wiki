@@ -27,18 +27,19 @@ You should be prepared to spend a recommended 10 hours per week on the course an
 # **Learning Units**
 Learning Units (LUs) are the backbone of the Academy coursework. There are two types of LUs: Small Learning Units (SLUs) and Big Learning Units (BLUs).
 
-# **Small Learning Units (SLUs)**
+### **Small Learning Units (SLUs)**
 SLUs are the LUs that we use during the Bootcamp. They consist of:
 
-# **A presentation**
-A learning notebook, which explains the concepts in detail and shows how to solve the problems
-An example notebook, which summarizes the concepts so that it can be accessed quickly in the future
-An exercise notebook, which contains graded challenges for the students to solve, and some optional extra exercises. We take about 1 hour to go through an SLU on the Bootcamp, but students will need to revisit them later, to review the contents and finish the exercises.
-Big Learning Units (SLUs)
+* A presentation
+* A learning notebook, which explains the concepts in detail and shows how to solve the problems
+* An example notebook, which summarizes the concepts so that it can be accessed quickly in the future
+* An exercise notebook, which contains graded challenges for the students to solve, and some optional extra exercises. We take about 1 hour to go through an SLU on the Bootcamp, but students will need to revisit them later, to review the contents and finish the exercises.
+
+### **Big Learning Units (SLUs)**
 BLUs are longer LUs that are used during the specializations. They consist of:
 
-3 learning notebooks (usually), which explains the concepts in great detail and shows how to solve the problems
-An exercise notebook, which contains graded challenges for the students to solve, and some optional extra exercises. Each specialization has 3 BLUs and it takes about 10 hours to go through the contents and solve the exercises.
+* 3 learning notebooks (usually), which explains the concepts in great detail and shows how to solve the problems
+* An exercise notebook, which contains graded challenges for the students to solve, and some optional extra exercises. Each specialization has 3 BLUs and it takes about 10 hours to go through the contents and solve the exercises.
 
 **There's a chance that we'll have hackathons, the team is working on organizing that, so more updates should come soon!**
 
