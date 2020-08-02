@@ -28,32 +28,42 @@ As mentioned previously, this is our suggested schedule to help you keep track o
 
 Below we listed the 15 learning units that you need to complete, and when you should finish all the materials and exercises.
 
-Week 0: 04/08/2020 - 07/08/2020
+* Week 0: 04/08/2020 - 07/08/2020
+
 Setting up (Follow the instructions from ds-prep-course README.md)
 SLU000 - Jupyter Notebook
-Week 1: 10/08/2020 - 14/08/2020
+
+* Week 1: 10/08/2020 - 14/08/2020
 SLU01 - Programming Basics
 SLU02 - Data Structures
-Week 2: 17/08/2020 - 21/08/2020
+
+* Week 2: 17/08/2020 - 21/08/2020
 SLU03 - Flow Control
 SLU04 - Functions Fundamentals
-Week 3: 24/08/2020 - 28/08/2020
+
+* Week 3: 24/08/2020 - 28/08/2020
 SLUO5 - Functions Intermediate
 SLU06 - String & File Handing
-Week 4: 31/08/2020 - 04/09/2020
+
+* Week 4: 31/08/2020 - 04/09/2020
 SLU07 - Object Oriented Programming Basics
-Week 5: 07/09/2020 - 11/09/2020
+
+* Week 5: 07/09/2020 - 11/09/2020
 SLU08 - Object Oriented Programming Inheritance
-Week 6: 14/09/2020 - 18/09/2020
+
+* Week 6: 14/09/2020 - 18/09/2020
 SLU09 - Numpy & Linear Algebra Basics
 SLU010 - Numpy & Linear Algebra Intermediate
-Week 7: 21/09/2020 - 25/09/2020
+
+* Week 7: 21/09/2020 - 25/09/2020
 SLU11 - Command Lines
 SLU12 - Git Basics
-Week 8: 28/09/2020 - 02/10/2020
+
+* Week 8: 28/09/2020 - 02/10/2020
 SLU13 - Git Intermediate
 SLU14 - Modules & Packages
-Week 9: 05/10/2020 - 09/10/2020
+
+* Week 9: 05/10/2020 - 09/10/2020
 SLU14 - Final projects
 
 # Practicalities
