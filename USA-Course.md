@@ -20,7 +20,7 @@ April& May: Capstone
 
 # The Structure
 
-The USA lasts approximately 30 weeks of part-time work over the course of 8 months. Of that time, there are 8 days where we request you to be virtually present (usually on Sundays), and the rest is done remote via GitHub, Slack,[curriculum-development repo](https://github.com/LDSSA/curriculum-development) and the Academy's grading and submission system. You do not need to quit your primary responsibility to take part in this course.
+The USA lasts approximately 30 weeks of part-time work over the course of 8 months.  Everything is done remotely via GitHub, Slack, and the grading and submission system. You do not need to quit your primary responsibility to take part in this course.
 
 The curriculum can be referenced via the[curriculum-development repo](https://github.com/LDSSA/curriculum-development.
 
