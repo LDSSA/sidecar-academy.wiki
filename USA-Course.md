@@ -1,6 +1,6 @@
 The Unofficial Sidecar Academy is a free, self-pacing course dedicated to helping people become entry-level data scientists, by enabling access to introductory material and a community.
 
-This is its first edition, it consists of approximately 30 Learning Units. This edition is also the first to be held remotely, following the guidelines recommended by the Portuguese government and the world health organization.
+This is its first edition, it consists of approximately 30 Learning Units (which can be found [here](https://github.com/LDSSA/batch4-students)). This edition is also the first to be held remotely, following the guidelines recommended by the Portuguese government and the world health organization.
 
 It should not be mistaken for the Lisbon Data Science Academy, or the Starters Course.
 
